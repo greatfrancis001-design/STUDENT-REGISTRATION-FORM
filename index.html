@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+</head>
+
+<body>
+    <form action="/#" method="get">
+        <h1>Student Registration Form</h1>
+
+        <ol>
+            <h2>
+                <li>Personal Information</li>
+            </h2>
+
+
+            <label for="fn">FULL NAME:</label>
+            <input type="text" name="fn" id="fn" placeholder="full name"><br><br>
+            <label for="fi">FIRST NAME:</label>
+            <input type="text" name="fi" id="fi" placeholder="enter first name"><br><br>
+            <label for="ln">LAST NAME:</label>
+            <input type="text" name="ln" id="ln" placeholder="enter last name"><br><br>
+            <label for="ag">AGE:</label>
+            <input type="text" name="age" id="ag"><br>
+
+            <hr>
+
+
+            <h2>
+                <li>Contact Information</li>
+            </h2>
+
+
+            <label for="em">Email Address:</label>
+            <input type="email" name="em" id="em" placeholder="example@gmail.com"><br><br>
+            <label for="num">Phone Number:</label>
+            <input type="tel" name="num" id="num" placeholder="enter phone number"> <br><br>
+            <label for="ha">Home address:</label>
+            <input type="text" name="ha" id="ha" placeholder="Enter your home address"><br><br>
+            <label for="st">State:</label>
+            <input type="text" name="st" id="st" placeholder="Enter your state"><br><br>
+            <label for="ps code">Postal Code:</label>
+            <input type="text" name="ps" id="ps code" placeholder="enter postal code"><br><br>
+            <label for="web">Personal website:</label>
+            <input type="url" name="web" id="web" placeholder="https://example.com"><br>
+
+            <hr>
+            <!-- no3  -->
+            <h2>
+                <li>Account Information</li>
+            </h2>
+            <label for="us">Username:</label>
+            <input type="text" name="usern" id="us" placeholder="enter username"><br><br>
+            <label for="pwd">Password:</label>
+            <input type="password" name="pwd" id="pwd" placeholder="enter password"><br><br>
+            <label for="pwd2">Confirm Password;</label>
+            <input type="password" name="pwd2" id="pwd2" placeholder="confirm password"><br><br>
+
+            <hr>
+
+            <!-- no4 -->
+
+            <h2>
+                <li>Academic Information</li>
+            </h2>
+            <label for="id">Student ID:</label>
+            <input type="text" name="id" id="id" placeholder="enter student ID"><br><br>
+            <label for="admin">Admission Number</label>
+            <input type="number" name="admin" id="admin" placeholder="enter admission number"><br><br>
+            <label for="cs">Course of Study</label>
+            <input type="text" name="course" id="cs" placeholder="e.g software engineering"><br><br>
+            <label for="level">Level</label>
+            <input type="text" name="level" id="level"><br><br>
+            <label for="gp">CGPA</label>
+            <input type="tel" name="cgpa" id="gp" placeholder="e.g 4.50"><br><br>
+            <label for="GD">Expected Graduation Date</label>
+            <select name="graduation date" id="GD">
+                <option value="2026">2026</option>
+                <option value="2027">2027</option>
+                <option value="2028">2028</option>
+                <option value="2029">2029</option>
+                <option value="2030">2030</option>
+            </select><br>
+
+            <hr>
+            <!-- no5 -->
+            <h2>
+                <li>Programming Information</li>
+            </h2>
+            <p>Favourite Programming Language:</p>
+            <input type="radio" name="lan" id="HC" value="HTML/CSS">
+            <label for="HC"> HTML/CSS</label>
+            <input type="radio" name="lan" id="JS" value="JavaScript">
+            <label for="JS">JavaScript</label>
+            <input type="radio" name="lan" id="PH" value="Python">
+            <label for="PH">Python</label>
+            <input type="radio" name="lan" id="Java" value="Java">
+            <label for="Java">Java</label>
+            <input type="radio" name="lan" id="C++" value="C++">
+            <label for="C++">C++</label><br>
+            <input type="radio" name="lan" id="od" value="Others">
+            <label for="od">Others</label><br><br>
+            <p>Programming Skill
+            </p>
+            <input type="checkbox" name="html" id="">HTML
+            <input type="checkbox" name="CSS" id="">CSS
+            <input type="checkbox" name="JavaScript" id="">JavaScript
+            <input type="checkbox" name="React" id="">React
+            <input type="checkbox" name="Node.js" id="">Node.js 
+            <input type="checkbox" name="Python" id="">Python
+            <input type="checkbox" name="Git" id="">Git
+
+            <hr>
+
+            <!-- no6 -->
+            <h2>
+                <li>Student Preferences</li>
+            </h2>
+            <label for="ST">Preferred Study Time</label>
+            <select name="Preferred Study Time" id="ST">
+                <option value="9 am">9 am</option>
+                <option value="10 am">10 am</option>
+                <option value="11 am">11 am</option>
+
+
+            </select><br><br>
+
+            <label for="pd">Preferred Study Date</label>
+            <select name="Preferred Study Date" id="pd">
+                <option value="12th">12th</option>
+                <option value="11th">11th</option>
+                <option value="6th">6th</option>
+            </select><br><br>
+
+            <label for="HS">Hours studied Per Day:</label>
+            <input type="number" name="hour of study" id="HS"><br><br>
+            <label for="cl">Favourite Color:</label>
+            <input type="color" name="color" id="cl"><br><br>
+            <label for="SL">Satisfaction Level</label>
+            <input type="range" name="SL" id="SL"><br>
+            <hr>
+
+            <!-- no7 -->
+            <h2>
+                <li>Additional Information</li>
+            </h2>
+            <label for="SC">Search for a Course</label>
+            <input type="text" name="search for a course" id="SC"><br><br>
+            <label for="LP">Linkedin Profile</label>
+            <input type="url" name="linkedin profile" id="LP" placeholder="https://linkedin.com/in/username"><br><br>
+            <label for="CV">Upload CV</label>
+            <input type="file" name="CV" id="CV"><br><br>
+            <label for="EC">Emergency Contact Phone:</label>
+            <input type="tel" name="Emergency Contact" id="EC" placeholder="08012345678"><br>
+
+            <hr>
+
+            <!-- n08 -->
+            <h2>
+                <li>Agreement</li>
+            </h2>
+            <input type="checkbox" name="yes" id="yes">
+            <label for="yes">I Confirm that the above information i provided is correct</label><br><br>
+            <input type="checkbox" name="yes" id="y">
+            <label for="y">I want receive student updates and annoucement</label><br>
+
+            <hr>
+
+            <!-- no9 -->
+            <h2>
+                <li>About Me</li>
+            </h2>
+            <label for="nick">Nickname:</label>
+            <input type="text" name="Nicknamem" id="nick"><br><br>
+            <label for="Am">About Me:</label>
+            <textarea name="About Me" id="Am" placeholder="Tell us about youorself"></textarea><br><br>
+            <label for="XP">Years of Programming Experience:</label>
+            <input type="number" name="experience" id="XP"><br><br>
+            <label for="date">Date you Startetd Programming</label>
+            <input type="date" name="date u started" id="date"><br><br>
+            <input type="checkbox" name="enjoy" id="enjoy c">
+            <label for="enjoy c">I Enjoy Coding</label><br><br>
+            <p>Programming Level</p>
+            <input type="radio" name="level" id="beginner" value="beginner">Beginner
+            <input type="radio" name="level" id="Intermediate" value="intermediate">Intermediate
+            <input type="radio" name="level" id="Advanced">Advanced <br><br>
+
+            <input type="submit" value="Register" placeholder="Register Student">
+            <input type="reset" value="clear form" placeholder="clear form">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </ol>
+    </form>
+</body>
+
+</html>
